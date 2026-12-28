@@ -1,0 +1,11 @@
+{
+  "name": "Jellyflix Notifications",
+  "key": "notifications",
+  "assembly": "Jellyflix.Notifications",
+  "guid": "771e86fc-cb9a-4852-bbbc-6725f993db66",
+  "owner": "Erusel",
+  "category": "General",
+  "overview": "Cloche de notifications des nouveautés",
+  "description": "Cloche dans la barre du haut avec les films et épisodes ajoutés récemment, alerte quand un média arrive, notification du navigateur en option. Nécessite Jellyflix Core.",
+  "order": 80
+}
