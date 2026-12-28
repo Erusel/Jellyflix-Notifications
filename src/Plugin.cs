@@ -22,7 +22,4 @@ public sealed class Plugin : BasePlugin<PluginConfiguration>
     public override Guid Id => Guid.Parse("771e86fc-cb9a-4852-bbbc-6725f993db66");
 
     public override string Description => "Cloche dans la barre du haut avec les films et épisodes ajoutés récemment, alerte quand un média arrive, notification du navigateur en option. Nécessite Jellyflix Core.";
-
-    /// <summary>Ordre de chargement dans le bundle Jellyflix (Core = 0, Animations = 90).</summary>
-    public int JellyflixOrder => 80;
 }

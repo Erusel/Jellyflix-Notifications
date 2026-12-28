@@ -6,6 +6,5 @@
   "owner": "Erusel",
   "category": "General",
   "overview": "Cloche de notifications des nouveautés",
-  "description": "Cloche dans la barre du haut avec les films et épisodes ajoutés récemment, alerte quand un média arrive, notification du navigateur en option. Nécessite Jellyflix Core.",
-  "order": 80
+  "description": "Cloche dans la barre du haut avec les films et épisodes ajoutés récemment, alerte quand un média arrive, notification du navigateur en option. Nécessite Jellyflix Core."
 }
